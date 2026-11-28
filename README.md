@@ -8,13 +8,9 @@
 
 <h1>🌌 Hi, I'm Abdelrhman</h1>
 
-<p><b>SOC Engineer &amp; Software Engineer</b> who loves digging under the hood and turning ideas into real-world tools.</p>
+<p>Software engineer who loves turning ideas into real-world tools.<br/>
+Currently learning <b>Machine Learning</b> and working toward becoming a <b>malware analyst</b>.</p>
 
-<p>
-🛡️ Defending systems through <b>threat detection &amp; incident response</b><br/>
-🤖 Learning <b>Machine Learning</b> &amp; <b>Detection Engineering</b><br/>
-🔐 Working toward becoming a <b>Malware Analyst</b>
-</p>
 
 <p>
 <a href="https://www.linkedin.com/in/abdelrhman-naser-4480a8285"><img src="https://img.shields.io/badge/LinkedIn-1c3d8f?style=for-the-badge&logo=linkedin&logoColor=f5d33d" alt="LinkedIn" /></a>
