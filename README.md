@@ -232,3 +232,4 @@ I'm a **SOC engineer** passionate about **threat detection, incident response, a
 
 <!-- ===================== FOOTER ===================== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:f5d33d,40:2a52be,100:0a1a44&animation=twinkling" alt="Starry night wave footer" />
+
